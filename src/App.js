@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import "./index.css";
 
 const PRODUCTS = [
-  { id: 1, name: "T-Shirt", price: 15, img: "https://picsum.photos/200?1" },
-  { id: 2, name: "Jeans", price: 40, img: "https://picsum.photos/200?2" },
-  { id: 3, name: "Sneakers", price: 60, img: "https://picsum.photos/200?3" },
+  { id: 1, name: "T-Shirt", price: 15, img: "/images/shirt.jpeg" },
+  { id: 2, name: "Jeans", price: 40, img: "/images/jeans.jpeg" },
+  { id: 3, name: "Sneakers", price: 60, img: "/images/sneakers.jpeg" },
 ];
 
 export default function App() {
