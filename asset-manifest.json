@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/TUMILARA0407/SimpleShoppingCart-w-REACT/static/css/main.4eb54ff7.css",
+    "main.js": "/TUMILARA0407/SimpleShoppingCart-w-REACT/static/js/main.8e017859.js",
+    "index.html": "/TUMILARA0407/SimpleShoppingCart-w-REACT/index.html",
+    "main.4eb54ff7.css.map": "/TUMILARA0407/SimpleShoppingCart-w-REACT/static/css/main.4eb54ff7.css.map",
+    "main.8e017859.js.map": "/TUMILARA0407/SimpleShoppingCart-w-REACT/static/js/main.8e017859.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4eb54ff7.css",
+    "static/js/main.8e017859.js"
+  ]
+}
